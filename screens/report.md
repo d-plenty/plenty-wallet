@@ -1,4 +1,4 @@
-# Screen check: family.plenty.wallet.debug
+# Screen check: org.plentysoftware.wallet.debug
 
 ## Problems
 
