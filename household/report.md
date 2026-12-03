@@ -38,58 +38,64 @@ light: main screen: Library card, Card
 ![light: main screen: Library card, Card > Star it (changed)](shots/009-light-main-screen-library-card-card-star-it-changed.png)  
 light: main screen: Library card, Card > Star it (changed)
 
-![light: tab Add](shots/010-light-tab-add.png)  
+![light: main screen: Library card, Card > Edit](shots/010-light-main-screen-library-card-card-edit.png)  
+light: main screen: Library card, Card > Edit
+
+![light: main screen: Library card, Card > More (changed)](shots/011-light-main-screen-library-card-card-more-changed.png)  
+light: main screen: Library card, Card > More (changed)
+
+![light: tab Add](shots/012-light-tab-add.png)  
 light: tab Add
 
-![light: settings](shots/011-light-settings.png)  
+![light: settings](shots/013-light-settings.png)  
 light: settings
 
-![Settings > Showing a card, Stacked like a wallet](shots/012-settings-showing-a-card-stacked-like-a-wallet.png)  
+![Settings > Showing a card, Stacked like a wallet](shots/014-settings-showing-a-card-stacked-like-a-wallet.png)  
 Settings > Showing a card, Stacked like a wallet
 
 - Settings > Showing a card, Stacked like a wallet: opened a new screen or dialog
 
-![Settings > Groups, Shopping, Tickets, ID, Fuel](shots/013-settings-groups-shopping-tickets-id-fuel.png)  
+![Settings > Groups, Shopping, Tickets, ID, Fuel](shots/015-settings-groups-shopping-tickets-id-fuel.png)  
 Settings > Groups, Shopping, Tickets, ID, Fuel
 
 - Settings > Groups, Shopping, Tickets, ID, Fuel: opened a new screen or dialog
 
-![Settings > Reminders](shots/014-settings-reminders.png)  
+![Settings > Reminders](shots/016-settings-reminders.png)  
 Settings > Reminders
 
 - Settings > Reminders: opened a new screen or dialog
 
-![Settings > Pass updates, On Wi-Fi](shots/015-settings-pass-updates-on-wi-fi.png)  
+![Settings > Pass updates, On Wi-Fi](shots/017-settings-pass-updates-on-wi-fi.png)  
 Settings > Pass updates, On Wi-Fi
 
 - Settings > Pass updates, On Wi-Fi: opened a new screen or dialog
 
-![Settings > Widget and shortcuts](shots/016-settings-widget-and-shortcuts.png)  
+![Settings > Widget and shortcuts](shots/018-settings-widget-and-shortcuts.png)  
 Settings > Widget and shortcuts
 
 - Settings > Widget and shortcuts: opened a new screen or dialog
 
-![Settings > Make it yours](shots/017-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/019-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/018-settings-accessibility.png)  
+![Settings > Accessibility](shots/020-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/019-settings-language-and-region.png)  
+![Settings > Language and region](shots/021-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/020-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/022-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Import and export](shots/021-settings-import-and-export.png)  
+![Settings > Import and export](shots/023-settings-import-and-export.png)  
 Settings > Import and export
 
 - Settings > Import and export: opened a new screen or dialog
@@ -98,34 +104,34 @@ Settings > Import and export
 
 - Settings > Import and export > Export: **nothing happened**
 
-![Settings > Your data](shots/022-settings-your-data.png)  
+![Settings > Your data](shots/024-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/023-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/025-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/024-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/026-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/025-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/027-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/026-settings-advanced.png)  
+![Settings > Advanced](shots/028-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/027-settings-about.png)  
+![Settings > About](shots/029-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -140,5 +146,5 @@ Settings > About
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.9.3 on port 8787, data in /tmp/household-DbmyGX
+Plenty Connect 0.9.3 on port 8787, data in /tmp/household-Xd5NF8
 ```
