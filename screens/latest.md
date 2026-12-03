@@ -1,15 +1,63 @@
-# screens: success
+# screens: cancelled
 
-- commit: 6d6a6729d19aaa4f82c0ab91526e10acb64f717c
+- commit: 8d8a27029229a56da7c5cd39622dedfb76745693
 - ref: main
-- run: https://github.com/d-plenty/plenty-wallet/actions/runs/47107626686
-- time: 2026-12-03T12:50:15Z
+- run: https://github.com/d-plenty/plenty-wallet/actions/runs/47110473175
+- time: 2026-12-03T13:04:56Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/ExifInterface.kt:116:32 'static field TAG_ISO_SPEED_RATINGS: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/ExifInterface.kt:132:24 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Date?'.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:53:16 'constructor(): Time' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:54:10 'fun set(p0: Long): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:56:25 'field year: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:57:10 'fun set(p0: Long): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:59:30 'field year: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:11:20 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:20:125 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:23:20 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/String.kt:123:37 'enum entry WEBP: Bitmap.CompressFormat' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/String.kt:336:55 Redundant call of conversion method.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/TabLayout.kt:8:5 'fun setOnTabSelectedListener(p0: TabLayout.OnTabSelectedListener?): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:55:29 'static field FLAG_IGNORE_GLOBAL_SETTING: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:68:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:70:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:665:48 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:65 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:407:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:32 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:32 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:413:69 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:413:72 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:417:60 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:418:59 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:418:62 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:419:63 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:419:66 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1040:84 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1040:87 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1049:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1049:65 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1050:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1051:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1051:50 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1052:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1052:50 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1182:50 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1342:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1342:65 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1343:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1344:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1344:50 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1345:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1345:50 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Converters.kt:41:34 Condition is always 'false'.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:21:97 Unchecked cast of 'MutableList<Contact?>' to 'ArrayList<Contact>'.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:78:46 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
@@ -69,7 +117,7 @@ w: file:///home/runner/work/plenty-wallet/plenty-wallet/app/src/main/kotlin/fami
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796301574820.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796302734038.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-wallet/plenty-wallet/build/reports/problems/problems-report.html
 
@@ -79,55 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 42s
+BUILD SUCCESSFUL in 2m 32s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-
-## light
-
-- light: main screen: opened Bring them in from another app
-- Settings > Showing a card, Stacked like a wallet: opened a new screen or dialog
-- Settings > Groups, Shopping, Tickets, ID, Fuel: opened a new screen or dialog
-- Settings > Reminders: opened a new screen or dialog
-- Settings > Pass updates, On Wi-Fi: opened a new screen or dialog
-- Settings > Widget and shortcuts: opened a new screen or dialog
-- Settings > Make it yours: opened a new screen or dialog
-- Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened a new screen or dialog
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Import and export: opened a new screen or dialog
-- Settings > Import and export > Import: opened another app (com.google.android.documentsui)
-- Settings > Import and export > Export: **nothing happened**
-- Settings > Your data: opened a new screen or dialog
-- Settings > Recycle bin: opened a new screen or dialog
-- Settings > About Recycle bin: opened a new screen or dialog
-- Settings > Privacy and security: opened a new screen or dialog
-- Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen or dialog
-
-## dark
-
-- dark: main screen: opened Bring them in from another app
-- Settings > Showing a card, Stacked like a wallet: opened a new screen or dialog
-- Settings > Groups, Shopping, Tickets, ID, Fuel: opened a new screen or dialog
-- Settings > Reminders: opened a new screen or dialog
-- Settings > Pass updates, On Wi-Fi: opened a new screen or dialog
-- Settings > Widget and shortcuts: opened a new screen or dialog
-- Settings > Make it yours: opened a new screen or dialog
-- Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened a new screen or dialog
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Import and export: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Recycle bin: opened a new screen or dialog
-- Settings > About Recycle bin: opened a new screen or dialog
-- Settings > Privacy and security: opened a new screen or dialog
-- Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen or dialog
-
-## The icon on the home screen
-
-1 problems
 ```
