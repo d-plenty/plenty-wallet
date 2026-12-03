@@ -1,29 +1,21 @@
-# screens: failure
+# screens: cancelled
 
-- commit: 12fc83407dc0b620c4140d5777ae0e06f4d80c79
+- commit: 0bfc971c60fa79b9aed8a1ca1fb30d7b5a65bf52
 - ref: main
-- run: https://github.com/d-plenty/plenty-wallet/actions/runs/47009109490
-- time: 2026-12-03T01:13:15Z
+- run: https://github.com/d-plenty/plenty-wallet/actions/runs/47009793086
+- time: 2026-12-03T01:16:16Z
 
 ## Errors
 ```
-e: file:///home/runner/work/plenty-wallet/plenty-wallet/app/src/main/kotlin/family/plenty/wallet/MainActivity.kt:111:10 Smart cast to 'ViewGroup' is impossible, because 'fab' is a mutable property that could be mutated concurrently.
-
-> Task :app:compileFossDebugKotlin FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796260158866.json
-
---
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Execution failed for task ':app:compileFossDebugKotlin' (registered by plugin 'com.android.internal.application').
-> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: SMARTCAST_IMPOSSIBLE
-       Kotlin compiler error
-         Smart cast to 'ViewGroup' is impossible, because 'fab' is a mutable property that could be mutated concurrently.
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/ExifInterface.kt:116:32 'static field TAG_ISO_SPEED_RATINGS: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/ExifInterface.kt:132:24 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Date?'.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:53:16 'constructor(): Time' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:54:10 'fun set(p0: Long): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:56:25 'field year: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:57:10 'fun set(p0: Long): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:59:30 'field year: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:11:20 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:20:125 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
@@ -113,28 +105,21 @@ w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
 
 > Task :app:compileFossDebugKotlin
-e: file:///home/runner/work/plenty-wallet/plenty-wallet/app/src/main/kotlin/family/plenty/wallet/MainActivity.kt:111:10 Smart cast to 'ViewGroup' is impossible, because 'fab' is a mutable property that could be mutated concurrently.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/app/src/main/kotlin/family/plenty/wallet/CardActivity.kt:418:13 Expression is unused.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/app/src/main/kotlin/family/plenty/wallet/MainActivity.kt:214:84 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Long'.
 
-> Task :app:compileFossDebugKotlin FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796260158866.json
+> Task :app:compileFossDebugJavaWithJavac
+> Task :app:compressFossDebugJavaRes
+> Task :app:mergeFossDebugJavaResource
+> Task :app:mergeLibDexFossDebug
+> Task :app:dexBuilderFossDebug
+> Task :app:mergeProjectDexFossDebug
+> Task :app:packageFossDebug
+> Task :app:createFossDebugApkListingFileRedirect
+> Task :app:assembleFossDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796260450427.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-wallet/plenty-wallet/build/reports/problems/problems-report.html
-
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Execution failed for task ':app:compileFossDebugKotlin' (registered by plugin 'com.android.internal.application').
-> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: SMARTCAST_IMPOSSIBLE
-       Kotlin compiler error
-         Smart cast to 'ViewGroup' is impossible, because 'fab' is a mutable property that could be mutated concurrently.
-         Location: /home/runner/work/plenty-wallet/plenty-wallet/app/src/main/kotlin/family/plenty/wallet/MainActivity.kt:111
-
-* Try:
-> Run with --stacktrace option to get the stack trace.
-> Run with --info or --debug option to get more log output.
-> Run with --scan to get full insights from a Build Scan (powered by Develocity).
-> Get more help at https://help.gradle.org.
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
@@ -142,6 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 4m 6s
-54 actionable tasks: 54 executed
+BUILD SUCCESSFUL in 1m 36s
+62 actionable tasks: 62 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 ```
