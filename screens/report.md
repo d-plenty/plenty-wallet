@@ -45,214 +45,112 @@ Settings > Showing a card, Stacked like a wallet
 
 - Settings > Showing a card, Stacked like a wallet: opened a new screen or dialog
 
-![Settings > Groups, Shopping, Tickets, ID, Fuel](shots/013-settings-groups-shopping-tickets-id-fuel.png)  
-Settings > Groups, Shopping, Tickets, ID, Fuel
-
-- Settings > Groups, Shopping, Tickets, ID, Fuel: opened a new screen or dialog
-
-![Settings > Pass updates, On Wi-Fi](shots/014-settings-pass-updates-on-wi-fi.png)  
-Settings > Pass updates, On Wi-Fi
-
-- Settings > Pass updates, On Wi-Fi: opened a new screen or dialog
-
-![Settings > Widget and shortcuts](shots/015-settings-widget-and-shortcuts.png)  
-Settings > Widget and shortcuts
-
-- Settings > Widget and shortcuts: opened a new screen or dialog
-
-![Settings > Make it yours](shots/016-settings-make-it-yours.png)  
-Settings > Make it yours
-
-- Settings > Make it yours: opened a new screen or dialog
-
-![Settings > Accessibility](shots/017-settings-accessibility.png)  
-Settings > Accessibility
-
-- Settings > Accessibility: opened a new screen or dialog
-
-![Settings > Language and region](shots/018-settings-language-and-region.png)  
-Settings > Language and region
-
-- Settings > Language and region: opened a new screen or dialog
-
-![Settings > Reminders](shots/019-settings-reminders.png)  
-Settings > Reminders
-
-- Settings > Reminders: opened a new screen or dialog
-
-- Settings > Notification settings: opened another app (com.android.settings)
-
-![Settings > About Notification settings](shots/020-settings-about-notification-settings.png)  
-Settings > About Notification settings
-
-- Settings > About Notification settings: opened a new screen or dialog
-
-![Settings > Plenty Connect](shots/021-settings-plenty-connect.png)  
-Settings > Plenty Connect
-
-- Settings > Plenty Connect: opened a new screen or dialog
-
-![Settings > Your data](shots/022-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen or dialog
-
-![Settings > Import and export](shots/023-settings-import-and-export.png)  
-Settings > Import and export
-
-- Settings > Import and export: opened a new screen or dialog
-
-- Settings > Import and export > Import: opened another app (com.google.android.documentsui)
-
-![Settings > Import and export > Export](shots/024-settings-import-and-export-export.png)  
-Settings > Import and export > Export
-
-- Settings > Import and export > Export: opened a new screen or dialog
-
-![Settings > Recycle bin](shots/025-settings-recycle-bin.png)  
-Settings > Recycle bin
-
-- Settings > Recycle bin: opened a new screen or dialog
-
-![Settings > About Recycle bin](shots/026-settings-about-recycle-bin.png)  
-Settings > About Recycle bin
-
-- Settings > About Recycle bin: opened a new screen or dialog
-
-![Settings > Privacy and security](shots/027-settings-privacy-and-security.png)  
-Settings > Privacy and security
-
-- Settings > Privacy and security: opened a new screen or dialog
-
-![Settings > Advanced](shots/028-settings-advanced.png)  
-Settings > Advanced
-
-- Settings > Advanced: opened a new screen or dialog
-
-- Settings > Help: opened another app (com.android.chrome)
-
-![Settings > About](shots/029-settings-about.png)  
-Settings > About
-
-- Settings > About: opened a new screen or dialog
-
 
 ## dark
 
 
-![dark: first open 1](shots/030-dark-first-open-1.png)  
+![dark: first open 1](shots/013-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/031-dark-first-open-2.png)  
+![dark: first open 2](shots/014-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/032-dark-first-open-3.png)  
+![dark: first open 3](shots/015-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: first open 4](shots/033-dark-first-open-4.png)  
+![dark: first open 4](shots/016-dark-first-open-4.png)  
 dark: first open 4
 
-![dark: main screen](shots/034-dark-main-screen.png)  
+![dark: first open 5](shots/017-dark-first-open-5.png)  
+dark: first open 5
+
+![dark: main screen](shots/018-dark-main-screen.png)  
 dark: main screen
 
-![dark: tab Add](shots/035-dark-tab-add.png)  
+![dark: tab Add](shots/019-dark-tab-add.png)  
 dark: tab Add
 
-![dark: settings](shots/036-dark-settings.png)  
+![dark: settings](shots/020-dark-settings.png)  
 dark: settings
 
-![Settings > Showing a card, Stacked like a wallet](shots/037-settings-showing-a-card-stacked-like-a-wallet.png)  
+![Settings > Showing a card, Stacked like a wallet](shots/021-settings-showing-a-card-stacked-like-a-wallet.png)  
 Settings > Showing a card, Stacked like a wallet
 
 - Settings > Showing a card, Stacked like a wallet: opened a new screen or dialog
 
-![Settings > Groups, Shopping, Tickets, ID, Fuel](shots/038-settings-groups-shopping-tickets-id-fuel.png)  
+![Settings > Groups, Shopping, Tickets, ID, Fuel](shots/022-settings-groups-shopping-tickets-id-fuel.png)  
 Settings > Groups, Shopping, Tickets, ID, Fuel
 
 - Settings > Groups, Shopping, Tickets, ID, Fuel: opened a new screen or dialog
 
-![Settings > Pass updates, On Wi-Fi](shots/039-settings-pass-updates-on-wi-fi.png)  
+![Settings > Pass updates, On Wi-Fi](shots/023-settings-pass-updates-on-wi-fi.png)  
 Settings > Pass updates, On Wi-Fi
 
 - Settings > Pass updates, On Wi-Fi: opened a new screen or dialog
 
-![Settings > Widget and shortcuts](shots/040-settings-widget-and-shortcuts.png)  
+![Settings > Widget and shortcuts](shots/024-settings-widget-and-shortcuts.png)  
 Settings > Widget and shortcuts
 
 - Settings > Widget and shortcuts: opened a new screen or dialog
 
-![Settings > Make it yours](shots/041-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/025-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/042-settings-accessibility.png)  
-Settings > Accessibility
+![Settings > Light or dark, Follow phone](shots/026-settings-light-or-dark-follow-phone.png)  
+Settings > Light or dark, Follow phone
 
-- Settings > Accessibility: opened a new screen or dialog
+- Settings > Light or dark, Follow phone: opened a new screen or dialog
 
-![Settings > Language and region](shots/043-settings-language-and-region.png)  
-Settings > Language and region
+![Settings > About Light or dark](shots/027-settings-about-light-or-dark.png)  
+Settings > About Light or dark
 
-- Settings > Language and region: opened a new screen or dialog
+- Settings > About Light or dark: opened a new screen or dialog
 
-![Settings > Reminders](shots/044-settings-reminders.png)  
-Settings > Reminders
+![Settings > Style, Plenty](shots/028-settings-style-plenty.png)  
+Settings > Style, Plenty
 
-- Settings > Reminders: opened a new screen or dialog
+- Settings > Style, Plenty: opened a new screen or dialog
 
-- Settings > Notification settings: opened another app (com.android.settings)
+![Settings > About Style](shots/029-settings-about-style.png)  
+Settings > About Style
 
-![Settings > About Notification settings](shots/045-settings-about-notification-settings.png)  
-Settings > About Notification settings
+- Settings > About Style: opened a new screen or dialog
 
-- Settings > About Notification settings: opened a new screen or dialog
+![Settings > Corners, Round](shots/030-settings-corners-round.png)  
+Settings > Corners, Round
 
-![Settings > Plenty Connect](shots/046-settings-plenty-connect.png)  
-Settings > Plenty Connect
+- Settings > Corners, Round: opened a new screen or dialog
 
-- Settings > Plenty Connect: opened a new screen or dialog
+![Settings > About Corners](shots/031-settings-about-corners.png)  
+Settings > About Corners
 
-![Settings > Your data](shots/047-settings-your-data.png)  
-Settings > Your data
+- Settings > About Corners: opened a new screen or dialog
 
-- Settings > Your data: opened a new screen or dialog
+![Settings > Spacing, Normal](shots/032-settings-spacing-normal.png)  
+Settings > Spacing, Normal
 
-![Settings > Import and export](shots/048-settings-import-and-export.png)  
-Settings > Import and export
+- Settings > Spacing, Normal: opened a new screen or dialog
 
-- Settings > Import and export: opened a new screen or dialog
+![Settings > About Spacing](shots/033-settings-about-spacing.png)  
+Settings > About Spacing
 
-![Settings > Recycle bin](shots/049-settings-recycle-bin.png)  
-Settings > Recycle bin
+- Settings > About Spacing: opened a new screen or dialog
 
-- Settings > Recycle bin: opened a new screen or dialog
+![Settings > Names under the tabs, Always](shots/034-settings-names-under-the-tabs-always.png)  
+Settings > Names under the tabs, Always
 
-![Settings > About Recycle bin](shots/050-settings-about-recycle-bin.png)  
-Settings > About Recycle bin
+- Settings > Names under the tabs, Always: opened a new screen or dialog
 
-- Settings > About Recycle bin: opened a new screen or dialog
+![Settings > About Names under the tabs](shots/035-settings-about-names-under-the-tabs.png)  
+Settings > About Names under the tabs
 
-![Settings > Privacy and security](shots/051-settings-privacy-and-security.png)  
-Settings > Privacy and security
-
-- Settings > Privacy and security: opened a new screen or dialog
-
-![Settings > Advanced](shots/052-settings-advanced.png)  
-Settings > Advanced
-
-- Settings > Advanced: opened a new screen or dialog
-
-- Settings > Help: opened another app (com.android.chrome)
-
-![Settings > About](shots/053-settings-about.png)  
-Settings > About
-
-- Settings > About: opened a new screen or dialog
+- Settings > About Names under the tabs: opened a new screen or dialog
 
 
 ## The icon on the home screen
 
 
-![app drawer](shots/054-app-drawer.png)  
+![app drawer](shots/036-app-drawer.png)  
 app drawer
