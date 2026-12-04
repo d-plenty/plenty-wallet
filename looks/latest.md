@@ -1,9 +1,9 @@
 # looks: success
 
-- commit: c3cdc2a0fe49d660c60423af2e120d89ee52749b
+- commit: 4e41110d3695fe67c5ecdec56fd20d16c1b54d9f
 - ref: main
-- run: https://github.com/plentysoftware/plenty-wallet/actions/runs/47246315207
-- time: 2026-12-04T02:12:22Z
+- run: https://github.com/plentysoftware/plenty-wallet/actions/runs/47282018980
+- time: 2026-12-04T07:00:00Z
 
 ## Errors
 ```
@@ -102,6 +102,7 @@ w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/
 > Task :plenty-apps:commons:compressDebugJavaRes
 > Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
+> Task :app:mergeLibDexFossDebug
 
 > Task :app:compileFossDebugKotlin
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/app/src/main/kotlin/org/plentysoftware/wallet/CardActivity.kt:463:13 Expression is unused.
@@ -112,11 +113,10 @@ w: file:///home/runner/work/plenty-wallet/plenty-wallet/app/src/main/kotlin/org/
 > Task :app:mergeFossDebugJavaResource
 > Task :app:dexBuilderFossDebug
 > Task :app:mergeProjectDexFossDebug
-> Task :app:mergeLibDexFossDebug
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796349246754.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796366472673.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-wallet/plenty-wallet/build/reports/problems/problems-report.html
 
@@ -126,7 +126,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 10s
+BUILD SUCCESSFUL in 3m 3s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 problems: 16
