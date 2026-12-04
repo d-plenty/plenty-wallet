@@ -2,7 +2,7 @@
 
 ## Problems
 
-- Nothing happened after tapping **Settings > Import and export > Export**
+None found.
 
 ## light
 
@@ -38,78 +38,88 @@ Settings > Groups, Shopping, Tickets, ID, Fuel
 
 - Settings > Groups, Shopping, Tickets, ID, Fuel: opened a new screen or dialog
 
-![Settings > Reminders](shots/010-settings-reminders.png)  
-Settings > Reminders
-
-- Settings > Reminders: opened a new screen or dialog
-
-![Settings > Pass updates, On Wi-Fi](shots/011-settings-pass-updates-on-wi-fi.png)  
+![Settings > Pass updates, On Wi-Fi](shots/010-settings-pass-updates-on-wi-fi.png)  
 Settings > Pass updates, On Wi-Fi
 
 - Settings > Pass updates, On Wi-Fi: opened a new screen or dialog
 
-![Settings > Widget and shortcuts](shots/012-settings-widget-and-shortcuts.png)  
+![Settings > Widget and shortcuts](shots/011-settings-widget-and-shortcuts.png)  
 Settings > Widget and shortcuts
 
 - Settings > Widget and shortcuts: opened a new screen or dialog
 
-![Settings > Make it yours](shots/013-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/012-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/014-settings-accessibility.png)  
+![Settings > Accessibility](shots/013-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/015-settings-language-and-region.png)  
+![Settings > Language and region](shots/014-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/016-settings-plenty-connect.png)  
+![Settings > Reminders](shots/015-settings-reminders.png)  
+Settings > Reminders
+
+- Settings > Reminders: opened a new screen or dialog
+
+- Settings > Notification settings: opened another app (com.android.settings)
+
+![Settings > About Notification settings](shots/016-settings-about-notification-settings.png)  
+Settings > About Notification settings
+
+- Settings > About Notification settings: opened a new screen or dialog
+
+![Settings > Plenty Connect](shots/017-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
-
-![Settings > Import and export](shots/017-settings-import-and-export.png)  
-Settings > Import and export
-
-- Settings > Import and export: opened a new screen or dialog
-
-- Settings > Import and export > Import: opened another app (com.google.android.documentsui)
-
-- Settings > Import and export > Export: **nothing happened**
 
 ![Settings > Your data](shots/018-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/019-settings-recycle-bin.png)  
+![Settings > Import and export](shots/019-settings-import-and-export.png)  
+Settings > Import and export
+
+- Settings > Import and export: opened a new screen or dialog
+
+- Settings > Import and export > Import: opened another app (com.google.android.documentsui)
+
+![Settings > Import and export > Export](shots/020-settings-import-and-export-export.png)  
+Settings > Import and export > Export
+
+- Settings > Import and export > Export: opened a new screen or dialog
+
+![Settings > Recycle bin](shots/021-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/020-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/022-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/021-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/023-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/022-settings-advanced.png)  
+![Settings > Advanced](shots/024-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/023-settings-about.png)  
+![Settings > About](shots/025-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -118,105 +128,112 @@ Settings > About
 ## dark
 
 
-![dark: first open 1](shots/024-dark-first-open-1.png)  
+![dark: first open 1](shots/026-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/025-dark-first-open-2.png)  
+![dark: first open 2](shots/027-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/026-dark-first-open-3.png)  
+![dark: first open 3](shots/028-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: first open 4](shots/027-dark-first-open-4.png)  
+![dark: first open 4](shots/029-dark-first-open-4.png)  
 dark: first open 4
 
-![dark: main screen](shots/028-dark-main-screen.png)  
+![dark: main screen](shots/030-dark-main-screen.png)  
 dark: main screen
 
-![dark: tab Add](shots/029-dark-tab-add.png)  
+![dark: tab Add](shots/031-dark-tab-add.png)  
 dark: tab Add
 
-![dark: settings](shots/030-dark-settings.png)  
+![dark: settings](shots/032-dark-settings.png)  
 dark: settings
 
-![Settings > Showing a card, Stacked like a wallet](shots/031-settings-showing-a-card-stacked-like-a-wallet.png)  
+![Settings > Showing a card, Stacked like a wallet](shots/033-settings-showing-a-card-stacked-like-a-wallet.png)  
 Settings > Showing a card, Stacked like a wallet
 
 - Settings > Showing a card, Stacked like a wallet: opened a new screen or dialog
 
-![Settings > Groups, Shopping, Tickets, ID, Fuel](shots/032-settings-groups-shopping-tickets-id-fuel.png)  
+![Settings > Groups, Shopping, Tickets, ID, Fuel](shots/034-settings-groups-shopping-tickets-id-fuel.png)  
 Settings > Groups, Shopping, Tickets, ID, Fuel
 
 - Settings > Groups, Shopping, Tickets, ID, Fuel: opened a new screen or dialog
 
-![Settings > Reminders](shots/033-settings-reminders.png)  
-Settings > Reminders
-
-- Settings > Reminders: opened a new screen or dialog
-
-![Settings > Pass updates, On Wi-Fi](shots/034-settings-pass-updates-on-wi-fi.png)  
+![Settings > Pass updates, On Wi-Fi](shots/035-settings-pass-updates-on-wi-fi.png)  
 Settings > Pass updates, On Wi-Fi
 
 - Settings > Pass updates, On Wi-Fi: opened a new screen or dialog
 
-![Settings > Widget and shortcuts](shots/035-settings-widget-and-shortcuts.png)  
+![Settings > Widget and shortcuts](shots/036-settings-widget-and-shortcuts.png)  
 Settings > Widget and shortcuts
 
 - Settings > Widget and shortcuts: opened a new screen or dialog
 
-![Settings > Make it yours](shots/036-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/037-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/037-settings-accessibility.png)  
+![Settings > Accessibility](shots/038-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/038-settings-language-and-region.png)  
+![Settings > Language and region](shots/039-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/039-settings-plenty-connect.png)  
+![Settings > Reminders](shots/040-settings-reminders.png)  
+Settings > Reminders
+
+- Settings > Reminders: opened a new screen or dialog
+
+- Settings > Notification settings: opened another app (com.android.settings)
+
+![Settings > About Notification settings](shots/041-settings-about-notification-settings.png)  
+Settings > About Notification settings
+
+- Settings > About Notification settings: opened a new screen or dialog
+
+![Settings > Plenty Connect](shots/042-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Import and export](shots/040-settings-import-and-export.png)  
-Settings > Import and export
-
-- Settings > Import and export: opened a new screen or dialog
-
-![Settings > Your data](shots/041-settings-your-data.png)  
+![Settings > Your data](shots/043-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/042-settings-recycle-bin.png)  
+![Settings > Import and export](shots/044-settings-import-and-export.png)  
+Settings > Import and export
+
+- Settings > Import and export: opened a new screen or dialog
+
+![Settings > Recycle bin](shots/045-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/043-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/046-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/044-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/047-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/045-settings-advanced.png)  
+![Settings > Advanced](shots/048-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/046-settings-about.png)  
+![Settings > About](shots/049-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -225,5 +242,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/047-app-drawer.png)  
+![app drawer](shots/050-app-drawer.png)  
 app drawer
