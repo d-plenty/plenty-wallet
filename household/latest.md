@@ -1,9 +1,9 @@
 # household: success
 
-- commit: 4e41110d3695fe67c5ecdec56fd20d16c1b54d9f
+- commit: 53ab3f62aa22af7c8e3b350db20048a0e8146016
 - ref: main
-- run: https://github.com/plentysoftware/plenty-wallet/actions/runs/47282019440
-- time: 2026-12-04T07:06:40Z
+- run: https://github.com/plentysoftware/plenty-wallet/actions/runs/47339465165
+- time: 2026-12-04T13:18:01Z
 
 ## Errors
 ```
@@ -52,8 +52,8 @@ w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connec
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:55:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:56:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:57:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:402:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:345:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:433:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:356:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:156:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:344:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
@@ -77,7 +77,7 @@ w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connec
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796367168079.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796389419749.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -87,10 +87,10 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 15s
+BUILD SUCCESSFUL in 2m 2s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-/home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-apps/tools/screens.py:478: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   n = find(name, clickable_only=True) or n
 Screen: normal, 1080x2400
 
@@ -117,7 +117,7 @@ Screen: normal, 1080x2400
 - Settings > Import and export: opened a new screen or dialog
 - Settings > Import and export > Import: opened another app (com.google.android.documentsui)
 - Settings > Import and export > Export: opened a new screen or dialog
-- Settings > Recycle bin: opened a new screen or dialog
+- Settings > Recycle bin: opened another app (com.google.android.apps.nexuslauncher)
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_vANhUCH3.", "removed", null], ["Work phone", "dev_k8fNoca-.", "on", null], ["Google sdk_gphone64_x86_64", "dev_YngvSeu5.", "on", null]], "records": {"wallet": {"dev_YngvSeu5.": 1, "dev_k8fNoca-.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_vANhUCH3.", "removed", null], ["Work phone", "dev_k8fNoca-.", "on", null], ["Google sdk_gphone64_x86_64", "dev_YngvSeu5.", "removed", "dev_8EVkq2AtyKQY"], ["Google sdk_gphone64_x86_64", "dev_8EVkq2At.", "on", null]], "records": {"wallet": {"dev_8EVkq2At.": 1, "dev_k8fNoca-.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_vANhUCH3.", "removed", null], ["Work phone", "dev_k8fNoca-.", "on", null], ["Google sdk_gphone64_x86_64", "dev_YngvSeu5.", "removed", "dev_8EVkq2AtyKQY"], ["Google sdk_gphone64_x86_64", "dev_8EVkq2At.", "on", null]], "records": {"wallet": {"dev_8EVkq2At.": 1, "dev_k8fNoca-.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_OX9Tpgmm.", "removed", null], ["Work phone", "dev_A1a9IEu7.", "on", null], ["Google sdk_gphone64_x86_64", "dev_1kvvNryi.", "on", null]], "records": {"wallet": {"dev_1kvvNryi.": 1, "dev_A1a9IEu7.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_OX9Tpgmm.", "removed", null], ["Work phone", "dev_A1a9IEu7.", "on", null], ["Google sdk_gphone64_x86_64", "dev_1kvvNryi.", "removed", "dev_iidYQT0Rrxz9"], ["Google sdk_gphone64_x86_64", "dev_iidYQT0R.", "on", null]], "records": {"wallet": {"dev_A1a9IEu7.": 1, "dev_iidYQT0R.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_OX9Tpgmm.", "removed", null], ["Work phone", "dev_A1a9IEu7.", "on", null], ["Google sdk_gphone64_x86_64", "dev_1kvvNryi.", "removed", "dev_iidYQT0Rrxz9"], ["Google sdk_gphone64_x86_64", "dev_iidYQT0R.", "on", null]], "records": {"wallet": {"dev_A1a9IEu7.": 1, "dev_iidYQT0R.": 1}}}
 0 problems
 ```
