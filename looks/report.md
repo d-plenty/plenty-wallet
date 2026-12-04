@@ -4,6 +4,7 @@
 
 - Phone, light: couldn't find **The Townsville Community Library and Inf** in the wallet
 - Phone, dark (true black): couldn't find **The Townsville Community Library and Inf** in the wallet
+- Phone, sideways: the screen didn't turn sideways (the check couldn't turn it)
 - Phone, sideways: couldn't find **The Townsville Community Library and Inf** in the wallet
 - Phone, large text: couldn't find **The Townsville Community Library and Inf** in the wallet
 - Phone, largest text, dark: couldn't find **The Townsville Community Library and Inf** in the wallet
@@ -11,9 +12,11 @@
 - Small phone: couldn't find **The Townsville Community Library and Inf** in the wallet
 - Small phone, large text, your wallet: **The Townsville Community Library and Information Services Membership Card (Bohle Plains branch), Card** is under the gesture bar
 - Small phone, large text: couldn't find **The Townsville Community Library and Inf** in the wallet
+- Small phone, sideways: the screen didn't turn sideways (the check couldn't turn it)
 - Small phone, sideways, your wallet: **The Townsville Community Library and Information Services Membership Card (Bohle Plains branch), Card** is under the gesture bar
 - Small phone, sideways: couldn't find **The Townsville Community Library and Inf** in the wallet
 - Tablet: couldn't find **The Townsville Community Library and Inf** in the wallet
+- Tablet, sideways, dark: the screen didn't turn sideways (the check couldn't turn it)
 - Tablet, sideways, dark: couldn't find **The Townsville Community Library and Inf** in the wallet
 
 ## Phone, light
