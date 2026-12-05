@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: 53ab3f62aa22af7c8e3b350db20048a0e8146016
+- commit: 8e7c45d771fcc03775eab5ba49673e1e02f5396b
 - ref: main
-- run: https://github.com/plentysoftware/plenty-wallet/actions/runs/47339465165
-- time: 2026-12-04T13:24:18Z
+- run: https://github.com/plentysoftware/plenty-wallet/actions/runs/47450338814
+- time: 2026-12-05T00:48:32Z
 
 ## Errors
 ```
@@ -58,12 +58,12 @@ w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connec
 > Task :plenty-apps:commons:compileReleaseJavaWithJavac
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
-> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 > Task :plenty-apps:commons:compressReleaseJavaRes
 > Task :plenty-apps:commons:bundleLibCompileToJarRelease
+> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 
 > Task :app:compileFossReleaseKotlin
-w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:33:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
 
 > Task :app:compileFossReleaseJavaWithJavac
 > Task :app:mergeFossReleaseGeneratedProguardFiles
@@ -71,13 +71,13 @@ w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connec
 > Task :app:mergeFossReleaseJavaResource
 > Task :app:expandFossReleaseArtProfileWildcards
 > Task :app:minifyFossReleaseWithR8
-> Task :app:compileFossReleaseArtProfile
 > Task :app:convertShrunkResourcesToBinaryFossRelease
+> Task :app:compileFossReleaseArtProfile
 > Task :app:optimizeFossReleaseResources
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796389679172.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796430759010.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -87,7 +87,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 45s
+BUILD SUCCESSFUL in 4m 7s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_RbwyHaH8.", "removed", null], ["Work phone", "dev_iHu-TMr9.", "on", null], ["Google sdk_gphone64_x86_64", "dev_AV0bx5bU.", "on", null]], "records": {"wallet": {"dev_AV0bx5bU.": 1, "dev_iHu-TMr9.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_RbwyHaH8.", "removed", null], ["Work phone", "dev_iHu-TMr9.", "on", null], ["Google sdk_gphone64_x86_64", "dev_AV0bx5bU.", "removed", "dev_yGtw1qEwI1H3"], ["Google sdk_gphone64_x86_64", "dev_yGtw1qEw.", "on", null]], "records": {"wallet": {"dev_iHu-TMr9.": 1, "dev_yGtw1qEw.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_RbwyHaH8.", "removed", null], ["Work phone", "dev_iHu-TMr9.", "on", null], ["Google sdk_gphone64_x86_64", "dev_AV0bx5bU.", "removed", "dev_yGtw1qEwI1H3"], ["Google sdk_gphone64_x86_64", "dev_yGtw1qEw.", "on", null]], "records": {"wallet": {"dev_iHu-TMr9.": 1, "dev_yGtw1qEw.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_ZvuoKeuG.", "removed", null], ["Work phone", "dev_a2TMUZ3K.", "on", null], ["Google sdk_gphone64_x86_64", "dev_rdGc7GHA.", "on", null]], "records": {"wallet": {"dev_a2TMUZ3K.": 1, "dev_rdGc7GHA.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_ZvuoKeuG.", "removed", null], ["Work phone", "dev_a2TMUZ3K.", "on", null], ["Google sdk_gphone64_x86_64", "dev_rdGc7GHA.", "removed", "dev_UzQqEjAsy0mI"], ["Google sdk_gphone64_x86_64", "dev_UzQqEjAs.", "on", null]], "records": {"wallet": {"dev_UzQqEjAs.": 1, "dev_a2TMUZ3K.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_ZvuoKeuG.", "removed", null], ["Work phone", "dev_a2TMUZ3K.", "on", null], ["Google sdk_gphone64_x86_64", "dev_rdGc7GHA.", "removed", "dev_UzQqEjAsy0mI"], ["Google sdk_gphone64_x86_64", "dev_UzQqEjAs.", "on", null]], "records": {"wallet": {"dev_UzQqEjAs.": 1, "dev_a2TMUZ3K.": 1}}}
 0 problems
 ```
