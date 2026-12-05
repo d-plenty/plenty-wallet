@@ -1,15 +1,20 @@
 # household-release: success
 
-- commit: 1defe4b5b0edf87e48e407b2377b13f2ad041f18
-- ref: main
-- run: https://github.com/plentysoftware/plenty-wallet/actions/runs/47495669900
-- time: 2026-12-05T08:54:22Z
+- commit: c5b36ffc73071bfbaa8fe3cac2dc0a815b2dcd02
+- ref: wallet-0.6.0
+- run: https://github.com/plentysoftware/plenty-wallet/actions/runs/47529537311
+- time: 2026-12-05T14:33:56Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:38:71 'field locale: Locale!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:44:16 'field locale: Locale!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:333:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:385:22 'fun into(p0: Int, p1: Int): FutureTarget<Bitmap!>!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:28 'static field PROTOCOL_AIM: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:28 'static field PROTOCOL_YAHOO: Int' is deprecated. Deprecated in Java.
@@ -77,7 +82,7 @@ w: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connec
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796459996246.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796480412264.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -87,7 +92,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 4s
+BUILD SUCCESSFUL in 3m 5s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-wallet/plenty-wallet/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -104,19 +109,14 @@ Screen: normal, 1080x2400
 - light: main screen: opened From your other phone (card), Card
 - Settings > Showing a card, Stacked like a wallet: opened a new screen or dialog
 - Settings > Groups, Shopping, Tickets, ID, Fuel: opened a new screen or dialog
-- Settings > Pass updates, On Wi-Fi: opened a new screen or dialog
+- Settings > Pass updates, Any connection: opened a new screen or dialog
 - Settings > Widget and shortcuts: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
 - Settings > Language and region: opened a new screen or dialog
-- Settings > Reminders: opened a new screen or dialog
-- Settings > Notification settings: opened another app (com.android.settings)
-- Settings > About Notification settings: opened a new screen or dialog
+- Settings > Notifications, Reminders on: opened a new screen or dialog
 - Settings > Plenty Connect: opened a new screen or dialog
 - Settings > Your data: opened a new screen or dialog
-- Settings > Import and export: opened a new screen or dialog
-- Settings > Import and export > Import: opened another app (com.google.android.documentsui)
-- Settings > Import and export > Export: opened a new screen or dialog
 - Settings > Recycle bin: opened a new screen or dialog
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_L0GbTZ0I.", "removed", null], ["Work phone", "dev_1-cGmabx.", "on", null], ["Google sdk_gphone64_x86_64", "dev_L9B-My1g.", "on", null]], "records": {"wallet": {"dev_1-cGmabx.": 1, "dev_L9B-My1g.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_L0GbTZ0I.", "removed", null], ["Work phone", "dev_1-cGmabx.", "on", null], ["Google sdk_gphone64_x86_64", "dev_L9B-My1g.", "removed", "dev_0cnikqFALlMM"], ["Google sdk_gphone64_x86_64", "dev_0cnikqFA.", "on", null]], "records": {"wallet": {"dev_0cnikqFA.": 1, "dev_1-cGmabx.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_L0GbTZ0I.", "removed", null], ["Work phone", "dev_1-cGmabx.", "on", null], ["Google sdk_gphone64_x86_64", "dev_L9B-My1g.", "removed", "dev_0cnikqFALlMM"], ["Google sdk_gphone64_x86_64", "dev_0cnikqFA.", "on", null]], "records": {"wallet": {"dev_0cnikqFA.": 1, "dev_1-cGmabx.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_QSJSH61T.", "removed", null], ["Work phone", "dev_3AXuSD8b.", "on", null], ["Google sdk_gphone64_x86_64", "dev_HX61-LlF.", "on", null]], "records": {"wallet": {"dev_3AXuSD8b.": 1, "dev_HX61-LlF.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_QSJSH61T.", "removed", null], ["Work phone", "dev_3AXuSD8b.", "on", null], ["Google sdk_gphone64_x86_64", "dev_HX61-LlF.", "removed", "dev_56aYaa9wj75I"], ["Google sdk_gphone64_x86_64", "dev_56aYaa9w.", "on", null]], "records": {"wallet": {"dev_3AXuSD8b.": 1, "dev_56aYaa9w.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_QSJSH61T.", "removed", null], ["Work phone", "dev_3AXuSD8b.", "on", null], ["Google sdk_gphone64_x86_64", "dev_HX61-LlF.", "removed", "dev_56aYaa9wj75I"], ["Google sdk_gphone64_x86_64", "dev_56aYaa9w.", "on", null]], "records": {"wallet": {"dev_3AXuSD8b.": 1, "dev_56aYaa9w.": 1}}}
 0 problems
 ```
