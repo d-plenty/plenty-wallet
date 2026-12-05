@@ -1,9 +1,9 @@
 # looks: success
 
-- commit: 53ab3f62aa22af7c8e3b350db20048a0e8146016
+- commit: 8e7c45d771fcc03775eab5ba49673e1e02f5396b
 - ref: main
-- run: https://github.com/plentysoftware/plenty-wallet/actions/runs/47339464769
-- time: 2026-12-04T13:52:15Z
+- run: https://github.com/plentysoftware/plenty-wallet/actions/runs/47450338652
+- time: 2026-12-05T00:28:43Z
 
 ## Errors
 ```
@@ -107,16 +107,16 @@ w: file:///home/runner/work/plenty-wallet/plenty-wallet/plenty-apps/commons/src/
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/app/src/main/kotlin/org/plentysoftware/wallet/CardActivity.kt:463:13 Expression is unused.
 w: file:///home/runner/work/plenty-wallet/plenty-wallet/app/src/main/kotlin/org/plentysoftware/wallet/MainActivity.kt:226:84 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Long'.
 
-> Task :app:mergeLibDexFossDebug
 > Task :app:compileFossDebugJavaWithJavac
 > Task :app:compressFossDebugJavaRes
 > Task :app:mergeFossDebugJavaResource
 > Task :app:dexBuilderFossDebug
 > Task :app:mergeProjectDexFossDebug
+> Task :app:mergeLibDexFossDebug
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796390845407.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796429432410.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-wallet/plenty-wallet/build/reports/problems/problems-report.html
 
@@ -126,7 +126,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 36s
+BUILD SUCCESSFUL in 2m 21s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 problems: 16
