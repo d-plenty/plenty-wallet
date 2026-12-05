@@ -3,23 +3,46 @@
 ## Problems
 
 - Phone, light: couldn't find **The Townsville Community Library and Inf** in the wallet
+- Phone, light: couldn't find **Bunnings gift card** in the wallet
+- Phone, light: couldn't get back to the wallet's **Add** button
+- Phone, light: couldn't find **Your data** in Settings
 - Phone, dark (true black): couldn't find **The Townsville Community Library and Inf** in the wallet
+- Phone, dark (true black): couldn't find **Bunnings gift card** in the wallet
+- Phone, dark (true black): couldn't get back to the wallet's **Add** button
 - Phone, sideways: the screen didn't turn sideways (the check couldn't turn it)
 - Phone, sideways: couldn't find **The Townsville Community Library and Inf** in the wallet
+- Phone, sideways: couldn't find **Bunnings gift card** in the wallet
+- Phone, sideways: couldn't get back to the wallet's **Add** button
 - Phone, large text: couldn't find **The Townsville Community Library and Inf** in the wallet
+- Phone, large text: couldn't find **Bunnings gift card** in the wallet
+- Phone, large text: couldn't get back to the wallet's **Add** button
 - Phone, largest text, dark: couldn't find **The Townsville Community Library and Inf** in the wallet
+- Phone, largest text, dark: couldn't find **Bunnings gift card** in the wallet
+- Phone, largest text, dark: couldn't get back to the wallet's **Add** button
+- Phone, largest text, dark: couldn't find **Your data** in Settings
 - Small phone, your wallet: **The Townsville Community Library and Information Services Membership Card (Bohle Plains branch), Card** is under the gesture bar
 - Small phone: couldn't find **The Townsville Community Library and Inf** in the wallet
+- Small phone: couldn't find **Bunnings gift card** in the wallet
+- Small phone: couldn't get back to the wallet's **Add** button
+- Small phone: couldn't find Settings
 - Small phone, large text, your wallet: **The Townsville Community Library and Information Services Membership Card (Bohle Plains branch), Card** is under the gesture bar
 - Small phone, large text, FreshMart Rewards: **Update balance** is under the gesture bar
-- Small phone, large text, Qantas TSV → BNE: **Calendar** is under the gesture bar
+- Small phone, large text, Qantas TSV → BNE: **Add to calendar** is under the gesture bar
 - Small phone, large text: couldn't find **The Townsville Community Library and Inf** in the wallet
+- Small phone, large text: couldn't find **Bunnings gift card** in the wallet
+- Small phone, large text: couldn't get back to the wallet's **Add** button
 - Small phone, sideways: the screen didn't turn sideways (the check couldn't turn it)
 - Small phone, sideways, your wallet: **The Townsville Community Library and Information Services Membership Card (Bohle Plains branch), Card** is under the gesture bar
 - Small phone, sideways: couldn't find **The Townsville Community Library and Inf** in the wallet
+- Small phone, sideways: couldn't find **Bunnings gift card** in the wallet
+- Small phone, sideways: couldn't get back to the wallet's **Add** button
 - Tablet: couldn't find **The Townsville Community Library and Inf** in the wallet
+- Tablet: couldn't find **Bunnings gift card** in the wallet
+- Tablet: couldn't get back to the wallet's **Add** button
 - Tablet, sideways, dark: the screen didn't turn sideways (the check couldn't turn it)
 - Tablet, sideways, dark: couldn't find **The Townsville Community Library and Inf** in the wallet
+- Tablet, sideways, dark: couldn't find **Bunnings gift card** in the wallet
+- Tablet, sideways, dark: couldn't get back to the wallet's **Add** button
 
 ## Phone, light
 
